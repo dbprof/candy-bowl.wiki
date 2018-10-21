@@ -9,5 +9,5 @@
 * 1 x Распаечная коробка из магазина электрики
 * 1 x Аккумулятор 9V
 2. Схема подключения:
-![Схема подключения](https://github.com/dbprof/cube-led-rgb/blob/master/3.png)
+![Схема подключения](https://github.com/dbprof/candy-bowl/blob/master/1.png)
 
