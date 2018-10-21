@@ -10,6 +10,4 @@
 * 1 x Аккумулятор 9V
 2. Схема подключения:
 ![Схема подключения](https://github.com/dbprof/cube-led-rgb/blob/master/3.png)
-3. Набор светодиодного куба 4х4х4 RGB:
-![Изображение набора для сборки](https://github.com/dbprof/cube-led-rgb/blob/master/2.jpg)
 
