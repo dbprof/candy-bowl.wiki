@@ -1,5 +1,5 @@
 # ARDUINO CANDY BOWL
-[![Видео](https://github.com/dbprof/candy-bowl/blob/master/screen.png)](https://youtu.be/YTmJQhjkC98)
+[![Видео](https://github.com/dbprof/candy-bowl/blob/master/screen2.png)](https://youtu.be/YTmJQhjkC98)
 
 Конфетница для TIC-TAC под управлением Arduino.
 1. Для сборки использовались:
